@@ -1,15 +1,15 @@
-**Restaurant Landing Page – React Project**
+**Flavour Haven – React Project**
 ===========================================
 
 A modern, responsive restaurant landing page built using **React.js**, featuring smooth navigation, reusable components, and clean UI/UX design.The website includes a hero section, about section, "How It Works", testimonials, and a contact area — all created using modular components.
 
-📸 **Screenshot**
+**Screenshot**
 -----------------
 
-> _(<img width="1317" height="670" alt="Screenshot 2025-12-02 at 2 24 46 AM" src="https://github.com/user-attachments/assets/28cdf56f-368d-4404-8938-096f35f6c024" />)_
+> <img width="1317" height="670" alt="Screenshot 2025-12-02 at 2 24 46 AM" src="https://github.com/user-attachments/assets/28cdf56f-368d-4404-8938-096f35f6c024" />
 
 
-🚀 **Features**
+**Features**
 ---------------
 
 *   Fully responsive landing page
@@ -25,7 +25,7 @@ A modern, responsive restaurant landing page built using **React.js**, featuring
 *   Works on all devices (mobile/tablet/desktop)
     
 
-🛠️ **Tech Stack**
+**Tech Stack**
 ------------------
 
 **Frontend:**
@@ -53,13 +53,13 @@ A modern, responsive restaurant landing page built using **React.js**, featuring
 
 Follow these steps to run the project locally:
 
-### **1️⃣ Clone the repository**
+### **1. Clone the repository**
 
 ```
 git clone https://github.com/your-username/restaurant-landing-page.git  cd flavour-haven 
 ```
 
-### **2️⃣ Install dependencies**
+### **2. Install dependencies**
 
 Make sure you have Node.js installed.
 
@@ -67,7 +67,7 @@ Make sure you have Node.js installed.
 npm install
 ```
 
-### **3️⃣ Start the development server**
+### **3. Start the development server**
 
 ```
 npm start
