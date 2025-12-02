@@ -6,7 +6,8 @@ A modern, responsive restaurant landing page built using **React.js**, featuring
 📸 **Screenshot**
 -----------------
 
-> _()_
+> _(<img width="1317" height="670" alt="Screenshot 2025-12-02 at 2 24 46 AM" src="https://github.com/user-attachments/assets/28cdf56f-368d-4404-8938-096f35f6c024" />)_
+
 
 🚀 **Features**
 ---------------
@@ -47,11 +48,6 @@ A modern, responsive restaurant landing page built using **React.js**, featuring
 *   Node.js & npm
     
 
-📂 **Project Structure**
-------------------------
-
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   src/  │── Components/  │   ├── Navbar.js  │   ├── Home.js  │   ├── About.js  │   ├── Work.js  │   ├── Testimonial.js  │   ├── Contact.js  │   └── Footer.js  │  │── Assets/  │── App.js  │── App.css  │── index.js   `
-
 ⚙️ **Installation & Setup Guide**
 ---------------------------------
 
@@ -59,35 +55,25 @@ Follow these steps to run the project locally:
 
 ### **1️⃣ Clone the repository**
 
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   git clone https://github.com/your-username/restaurant-landing-page.git  cd restaurant-landing-page   `
+```
+git clone https://github.com/your-username/restaurant-landing-page.git  cd flavour-haven 
+```
 
 ### **2️⃣ Install dependencies**
 
 Make sure you have Node.js installed.
 
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   npm install   `
+```
+npm install
+```
 
 ### **3️⃣ Start the development server**
 
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   npm start   `
+```
+npm start
+```
 
 Your project will be available at:
-
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   http://localhost:3000   `
-
-### **4️⃣ Build for production (optional)**
-
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   npm run build   `
-
-This generates optimized static files in the /build folder.
-
-✨ **Customizations Included**
------------------------------
-
-*   Updated all section text with real, meaningful content
-    
-*   Added IDs inside components for clean navbar navigation
-    
-*   No layout or CSS disruption
-    
-*   Hero section rewritten with a new branded headline and tagline
+```
+http://localhost:3000
+```
